@@ -4,12 +4,7 @@
 using namespace std;
 
 void calcularRaizes(double a, double b, double c){
-    int raiz1, raiz2;
-
-    if(a == 0){
-        throw invalid_argument("O valo de A nao pode ser 0");
-    }
-
+    double raiz1, raiz2;
     double delta = (b * b) - (4 * a * c);
 
     if(delta > 0){
